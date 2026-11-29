@@ -1,0 +1,21 @@
+#!/bin/bash
+
+echo "=========================================="
+echo "        SYSTEM INFORMATION REPORT         "
+echo "=========================================="
+echo "Name: Gargi Tiwari"
+echo "Roll Number: 2601730039"
+echo "Date: $(date)"
+echo ""
+echo "------------ CPU INFORMATION -------------"
+echo "CPU Model: $(lscpu | grep 'Model name' | sed 's/Model name:[[:space:]]*//')"
+echo "Number of Cores: $(nproc)"
+echo ""
+echo "---------- MEMORY INFORMATION ------------"
+echo "Total Memory: $(free -h | awk '/^Mem:/ {print $2}')"
+echo "Used Memory: $(free -h | awk '/^Mem:/ {print $3}')"
+echo ""
+echo "------------ TOP 3 PROCESSES -------------"
+ps aux --sort=-%cpu | head -n 4
+echo "=========================================="
+echo "Report generated successfully."

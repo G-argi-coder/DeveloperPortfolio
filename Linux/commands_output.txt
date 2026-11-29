@@ -1,0 +1,51 @@
+=== 1. HOME DIRECTORY LISTING (ls -la ~) ===
+total 36
+drwxr-x--- 5 Gargi_3001 Gargi_3001 4096 Nov 29 06:44 .
+drwxr-xr-x 3 root       root       4096 Nov 28 16:18 ..
+-rw-r--r-- 1 Gargi_3001 Gargi_3001  220 Nov 28 16:18 .bash_logout
+-rw-r--r-- 1 Gargi_3001 Gargi_3001 3771 Nov 28 16:18 .bashrc
+drwxr-x--- 4 Gargi_3001 Gargi_3001 4096 Nov 28 16:21 .cache
+drwxr-x--- 3 Gargi_3001 Gargi_3001 4096 Nov 28 16:21 .config
+-rw-r--r-- 1 Gargi_3001 Gargi_3001   59 Nov 28 16:30 .gitconfig
+-rw-r--r-- 1 Gargi_3001 Gargi_3001    0 Nov 28 16:21 .motd_shown
+-rw-r--r-- 1 Gargi_3001 Gargi_3001  807 Nov 28 16:18 .profile
+drwxr-xr-x 8 Gargi_3001 Gargi_3001 4096 Nov 29 06:44 DeveloperPortfolio
+
+=== 2. RUNNING PROCESSES (ps aux | head -10) ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24240 15468 ?        Ss   04:30   0:01 /sbin/init
+root           2  0.0  0.0   3820  2520 hvc0     Sl+  04:30   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   04:30   0:00 init-watcher
+root           7  0.0  0.0   3868  2464 hvc0     Sl+  04:30   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          50  0.0  0.2  50676 18216 ?        S<s  04:30   0:00 /usr/lib/systemd/systemd-journald
+systemd+      84  0.0  0.1  22416 14524 ?        Ss   04:30   0:00 /usr/lib/systemd/systemd-resolved
+root          95  0.0  0.1  34844 11976 ?        Ss   04:30   0:05 /usr/lib/systemd/systemd-udevd
+root         144  0.0  0.0   2888  1944 ?        Ss   04:30   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         145  0.0  0.0   4472  3156 ?        Ss   04:30   0:00 /usr/sbin/cron -f -P
+
+=== 3. DISK USAGE (df -h) ===
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         453G  203G  251G  45% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.3G  955G   1% /
+none            3.8G  144K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  524K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G   80K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G   80K  3.8G   1% /mnt/wslg/doc
+C:\             453G  203G  251G  45% /mnt/c
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           774M   12K  774M   1% /run/user/1000
+
+=== 4. MEMORY USAGE (free -h) ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       610Mi       6.8Gi       4.2Mi       303Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi

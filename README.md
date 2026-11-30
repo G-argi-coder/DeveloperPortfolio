@@ -3,7 +3,7 @@
 **Student:** Gargi Tiwari  
 **Roll Number:** 2601730039  
 **Program:** B.Tech Computer Science & Engineering (AI & ML) — K.R. Mangalam University  
-**Live Portfolio Website:** [https://github.io](https://github.io)
+**Live Portfolio Website:**
 
 ---
 
